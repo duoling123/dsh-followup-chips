@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Follow-up chips",
+    "description": "Shows clickable follow-up suggestion chips under completed assistant replies: hybrid local heuristics + model refinement, switchable in Settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,10 @@
+# Dependencies are loaded by DeepSeek Harness directly (no build step).
+node_modules/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Packaged artifacts (not part of the source repo)
+*.zip
